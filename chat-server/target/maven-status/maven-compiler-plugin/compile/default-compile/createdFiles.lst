@@ -1,0 +1,4 @@
+org\chat\server\ChatRoomServiceImpl.class
+org\chat\server\ClientHandler.class
+org\chat\server\ChatServer.class
+org\chat\server\RpcHandler.class

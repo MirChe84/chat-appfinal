@@ -1,0 +1,4 @@
+org\common\ChatRoomService.class
+org\common\Message.class
+org\common\User.class
+org\common\ChatRoom.class
